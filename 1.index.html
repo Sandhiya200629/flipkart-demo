@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fashion & Beauty Store</title>
+  <link rel="stylesheet" href="2.style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Fashion & Beauty Store</h1>
+  </header>
+  <p class="stock in">In Stock</p>
+  <span class="category">All</span>
+  <span class="category">Women</span>
+  <span class="category">Men</span>
+  <span class="category">Beauty</span>
+  <span class="category">Shoes</span>
+  <span class="category">Home Appliances</span>
+  <span class="category">Watch</span>
+  <span class="category">Phone</span>
+  <span class="category">Laptop</span>
+  <span class="category">Dress</span>
+
+  <!-- Product Section -->
+  <div class="container" id="product-list">
+    <!-- Products will come from JS -->
+  </div>
+  
+
+  <div id="qrBox">
+   <div>
+      <p><b>Scan & Pay (Demo)</b></p>
+
+      <h3 id="scanProductName"></h3>
+      <p id="scanProductPrice"></p>
+      <p id="scanProductTotal"></p>
+      
+    <div class="scanner">
+      <img src="qr.png">
+      <div class="scan-line"></div>
+      <br><br>
+      <button onclick="closeQR()">Close</button>
+   </div>
+  </div>
+  </div>
+  
+   <div id="successBox" style="display:none;">
+   <div class="success-content">
+      <div class="tick">✔</div>
+      <h3>Payment Successful</h3>
+      <p>Amount Paid Successfully</p>
+      <button onclick="closeSuccess()">Done</button>
+   </div>
+   </div>
+
+</body>
+    <script src="3.script.js"></script>
+
+</html>
