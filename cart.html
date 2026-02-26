@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Your Cart</h1>
+
+<input type="text" id="search" placeholder="Search product" onkeyup="searchCart()">
+
+<br><br>
+
+<select onchange="filterCategory(this.value)">
+    <option value="all">All</option>
+    <option value="electronics">Electronics</option>
+    <option value="fashion">Fashion</option>
+</select>
+
+<br><br>
+
+<div id="cart-items"></div>
+
+<h3>Total: ₹<span id="total">0</span></h3>
+
+<button onclick="goToCheckout()">Buy Now</button>
+<br><br>
+<a href="index.html">Back</a>
+
+<script src="script.js"></script>
+</body>
+</html>

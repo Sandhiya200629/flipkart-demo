@@ -223,6 +223,53 @@ function closeSuccess(){
 function closeQR() {
     document.getElementById("qrBox").style.display = "none";
 }
+function goToCheckout(){
+    window.location.href = "checkout.html";
+}
 
+function searchCart(){
+    let input = document.getElementById("search").value.toLowerCase();
+    let items = document.querySelectorAll("#cart-items p");
 
+    items.forEach(item=>{
+        if(item.innerText.toLowerCase().includes(input)){
+            item.style.display = "block";
+        } else {
+            item.style.display = "none";
+        }
+    });
+}
+
+function filterCategory(category){
+    alert("Category filter demo only");
+}
+
+function showPayment(){
+    let name = document.getElementById("name").value;
+    let address = document.getElementById("address").value;
+    let phone = document.getElementById("phone").value;
+
+    if(name && address && phone){
+        document.getElementById("payment-section").style.display = "block";
+        document.getElementById("address-section").style.display = "none";
+    } else {
+        alert("Fill all details");
+    }
+}
+
+function showUPI(){
+    document.getElementById("upi-section").style.display = "block";
+    document.getElementById("cod-section").style.display = "none";
+}
+
+function showCOD(){
+    document.getElementById("cod-section").style.display = "block";
+    document.getElementById("upi-section").style.display = "none";
+}
+
+function placeOrder(){
+    alert("Order Placed Successfully!");
+    localStorage.removeItem("cart");
+    window.location.href = "index.html";
+}
 
